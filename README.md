@@ -1,7 +1,7 @@
 
   # School - ERP - Admin
 
-  This is a code bundle for School - ERP - Admin. The original project is available at https://www.figma.com/design/CVkDQhPU16DWMS9reAGi0O/School---ERP---Admin.
+  This is a code bundle for School - ERP - Admin. 
 
   ## Running the code
 
